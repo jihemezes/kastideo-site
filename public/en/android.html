@@ -108,21 +108,42 @@
     <p>The ☰ menu opens the sections. A long press on a channel, movie or episode opens the menu (favourite, record, replay…). In the player, a tap shows the bar; a double-tap on the left skips back 10 s, on the right forward 30 s, in the centre pauses; a vertical swipe sets volume (right) or brightness (left). In landscape, the channel goes full screen.</p>
 
     <h2 id="telecommande">With a remote</h2>
-    <p>On Android TV, arrows move the selection, OK confirms and Back goes back. For live TV, the TV interface opens by default: up and down (or Channel +/−) change channel, digits enter a number, left opens the channel list. For movies and series, the Cinema interface opens: OK pauses, left and right skip back 10 s or forward 30 s. The remote's Play/Pause and fast-forward/rewind keys are supported.</p>
+    <p>On Android TV, everything works without touching the screen: arrows move the selection, OK confirms and Back goes back. The home screen, TV guide, settings and management screens are designed for the remote, as on Apple TV.</p>
+    <ul>
+      <li><b>Live TV</b>: the TV interface opens by default. Up and down (or Channel +/−) change channel, digits enter a number, left opens the channel list.</li>
+      <li><b>TV guide</b>: a grid to browse with the remote, with replay, recording and alerts on each programme.</li>
+      <li><b>Movies and series</b>: the Cinema interface opens. OK pauses, left and right skip back 10 s or forward 30 s. The remote's Play/Pause and fast-forward/rewind keys are supported.</li>
+      <li><b>Player options bar</b>: OK or Menu shows it. Audio track, subtitles (size, colour, position, offset), speed, picture format, next episode, record, MultiView, download. Subtitles are off at start by default.</li>
+      <li><b>Display styles</b>: Classic, Cinema or TV, chosen in settings.</li>
+    </ul>
+
+    <h2 id="tv-plus">TV features</h2>
+    <ul>
+      <li><b>Recording</b>: choice of storage (internal, USB or SD card), default duration, format, automatic deletion and a Recordings screen.</li>
+      <li><b>MultiView</b>: several channels on screen, with one connection per source.</li>
+      <li><b>Seen / unseen</b> and a maximum-quality option.</li>
+      <li><b>My videos</b>: network folders with SMB paths (for example <code>smb://NAS/Videos</code>).</li>
+      <li><b>Adult content</b>: optional 4-digit code, valid on Android, Windows and Linux.</li>
+      <li><b>Sound</b>: an audio diagnostic and output choice (stereo by default, automatic multichannel, Dolby or DTS passthrough), plus a player-specific volume.</li>
+      <li>Richer movie and series <b>pages</b>, a download icon per episode and “Download season”.</li>
+      <li><b>Setup from your phone</b>: sources, TMDB key and My videos are entered on the phone rather than with the remote.</li>
+      <li><b>History</b>: list of channels and titles you already watched.</li>
+    </ul>
 
     <h2 id="differences">What differs from the computer</h2>
     <ul>
       <li>Casting to a TV uses direct mode and does not handle local files: see <a href="/en/cast">Casting to a TV</a>.</li>
-      <li>Recordings and downloads are stored in the app's folder. Android may interrupt a background app: keep Kastideo open and the device plugged in during a recording.</li>
+      <li>Recordings and downloads are stored in the app's folder (on a TV you can choose internal storage, a USB stick or an SD card). Android may interrupt a background app: keep Kastideo open and the device plugged in during a recording.</li>
       <li>No launch at sign-in. YouTube opens in the device's browser.</li>
     </ul>
 
     <h2 id="maj">Updates</h2>
-    <p>Kastideo tells you when a new version exists. Download the new APK and install it over the old one: your settings are kept.</p>
+    <p>Kastideo tells you when a new version exists. On Android TV, the update page works with the remote. All APKs share the same version number: arm64, v7a, x86_64 and universal install over each other, and the built-in update picks the APK that matches the device's processor. Your settings are kept.</p>
 
     <h2 id="depannage">Trouble?</h2>
     <ul>
-      <li>“App not installed”: try the universal APK, or check there is enough free space.</li>
+      <li>“App not installed”: this should no longer happen when updating over the old version. Otherwise, try the universal APK, or check there is enough free space.</li>
+      <li>No sound: open the audio diagnostic in settings and try the stereo output.</li>
       <li>The file does not open: use a file manager rather than the browser.</li>
       <li>A channel does not start: turn off the VPN and check the playback log (see <a href="/en/fiabilite#journal">Fast, stable and frugal</a>).</li>
     </ul>

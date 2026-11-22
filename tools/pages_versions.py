@@ -247,21 +247,42 @@ VERSIONS = [
     <p>Le menu ☰ ouvre les sections. Un appui long sur une chaîne, un film ou un épisode ouvre le menu (favori, enregistrer, replay…). Dans le lecteur, un appui affiche la barre ; un double appui à gauche recule de 10 s, à droite avance de 30 s, au centre met en pause ; glisser verticalement règle le volume (à droite) ou la luminosité (à gauche). En paysage, la chaîne passe en plein écran.</p>
 
     <h2 id="telecommande">À la télécommande</h2>
-    <p>Sur Android TV, les flèches déplacent la sélection, OK valide et Retour revient en arrière. Pour le direct, l'interface TV s'ouvre par défaut : haut et bas (ou Chaîne +/−) changent de chaîne, les chiffres saisissent un numéro, gauche ouvre la liste des chaînes. Pour les films et séries, l'interface Cinéma s'ouvre : OK met en pause, gauche et droite reculent de 10 s ou avancent de 30 s. Les touches Lecture/Pause et Avance/Retour rapide sont prises en charge.</p>
+    <p>Sur Android TV, tout se fait sans toucher l'écran : les flèches déplacent la sélection, OK valide et Retour revient en arrière. L'accueil, le guide TV, les réglages et les écrans de gestion sont conçus pour la télécommande, comme sur Apple TV.</p>
+    <ul>
+      <li><b>Direct</b> : l'interface TV s'ouvre par défaut. Haut et bas (ou Chaîne +/−) changent de chaîne, les chiffres saisissent un numéro, gauche ouvre la liste des chaînes.</li>
+      <li><b>Guide TV</b> : une grille à parcourir à la télécommande, avec replay, enregistrement et alerte sur chaque émission.</li>
+      <li><b>Films et séries</b> : l'interface Cinéma s'ouvre. OK met en pause, gauche et droite reculent de 10 s ou avancent de 30 s. Les touches Lecture/Pause et Avance/Retour rapide sont prises en charge.</li>
+      <li><b>Barre d'options du lecteur</b> : OK ou Menu l'affiche. Piste audio, sous-titres (taille, couleur, position, décalage), vitesse, format d'image, épisode suivant, enregistrer, MultiVue, télécharger. Les sous-titres sont désactivés au démarrage par défaut.</li>
+      <li><b>Styles d'affichage</b> : Classique, Cinéma ou TV, au choix dans les réglages.</li>
+    </ul>
+
+    <h2 id="tv-plus">Fonctions du téléviseur</h2>
+    <ul>
+      <li><b>Enregistrer</b> : choix du stockage (interne, USB ou carte SD), durée par défaut, format, suppression automatique et écran Enregistrements.</li>
+      <li><b>MultiVue</b> : plusieurs chaînes à l'écran, avec une connexion par source.</li>
+      <li><b>Vu / non vu</b> et option de qualité maximale.</li>
+      <li><b>Mes vidéos</b> : dossiers du réseau avec des chemins SMB (par exemple <code>smb://NAS/Vidéos</code>).</li>
+      <li><b>Contenu adulte</b> : code à 4 chiffres facultatif, valable sur Android, Windows et Linux.</li>
+      <li><b>Son</b> : un diagnostic audio et le choix de la sortie (stéréo par défaut, multicanal automatique, Dolby ou DTS en passthrough), plus un volume propre au lecteur.</li>
+      <li><b>Fiches</b> de films et séries plus riches, icône de téléchargement par épisode et « Télécharger la saison ».</li>
+      <li><b>Configuration depuis le téléphone</b> : sources, clé TMDB et Mes vidéos se saisissent sur le téléphone plutôt qu'à la télécommande.</li>
+      <li><b>Historiques</b> : liste des chaînes et contenus déjà regardés.</li>
+    </ul>
 
     <h2 id="differences">Ce qui change par rapport à l'ordinateur</h2>
     <ul>
       <li>La diffusion vers un téléviseur se fait en mode direct et ne gère pas les fichiers locaux : voir <a href="cast.html">Envoyer à la télévision</a>.</li>
-      <li>Les enregistrements et téléchargements sont rangés dans le dossier de l'application. Android peut interrompre une application en arrière-plan : gardez Kastideo ouvert et l'appareil branché pendant un enregistrement.</li>
+      <li>Les enregistrements et téléchargements sont rangés dans le dossier de l'application (sur téléviseur, vous pouvez choisir le stockage interne, une clé USB ou une carte SD). Android peut interrompre une application en arrière-plan : gardez Kastideo ouvert et l'appareil branché pendant un enregistrement.</li>
       <li>Pas de lancement à l'ouverture de session. YouTube s'ouvre dans le navigateur de l'appareil.</li>
     </ul>
 
     <h2 id="maj">Mises à jour</h2>
-    <p>Kastideo vous prévient quand une nouvelle version existe. Téléchargez le nouvel APK et installez-le par-dessus : vos réglages sont conservés.</p>
+    <p>Kastideo vous prévient quand une nouvelle version existe. Sur Android TV, la page de mise à jour se pilote à la télécommande. Tous les APK portent le même numéro de version : arm64, v7a, x86_64 et universal s'installent les uns par-dessus les autres, et la mise à jour intégrée choisit l'APK adapté au processeur de l'appareil. Vos réglages sont conservés.</p>
 
     <h2 id="depannage">Un souci ?</h2>
     <ul>
-      <li>« Application non installée » : essayez l'APK universal, ou vérifiez qu'il reste de la place.</li>
+      <li>« Application non installée » : cela ne devrait plus arriver en mettant à jour par-dessus. Sinon, essayez l'APK universal, ou vérifiez qu'il reste de la place.</li>
+      <li>Pas de son : ouvrez le diagnostic audio dans les réglages et essayez la sortie stéréo.</li>
       <li>Le fichier ne s'ouvre pas : utilisez un gestionnaire de fichiers plutôt que le navigateur.</li>
       <li>Une chaîne ne démarre pas : coupez le VPN et consultez le Journal de lecture (voir <a href="fiabilite.html#journal">Rapide, stable et sobre</a>).</li>
     </ul>
@@ -289,21 +310,42 @@ VERSIONS = [
     <p>The ☰ menu opens the sections. A long press on a channel, movie or episode opens the menu (favourite, record, replay…). In the player, a tap shows the bar; a double-tap on the left skips back 10 s, on the right forward 30 s, in the centre pauses; a vertical swipe sets volume (right) or brightness (left). In landscape, the channel goes full screen.</p>
 
     <h2 id="telecommande">With a remote</h2>
-    <p>On Android TV, arrows move the selection, OK confirms and Back goes back. For live TV, the TV interface opens by default: up and down (or Channel +/−) change channel, digits enter a number, left opens the channel list. For movies and series, the Cinema interface opens: OK pauses, left and right skip back 10 s or forward 30 s. The remote's Play/Pause and fast-forward/rewind keys are supported.</p>
+    <p>On Android TV, everything works without touching the screen: arrows move the selection, OK confirms and Back goes back. The home screen, TV guide, settings and management screens are designed for the remote, as on Apple TV.</p>
+    <ul>
+      <li><b>Live TV</b>: the TV interface opens by default. Up and down (or Channel +/−) change channel, digits enter a number, left opens the channel list.</li>
+      <li><b>TV guide</b>: a grid to browse with the remote, with replay, recording and alerts on each programme.</li>
+      <li><b>Movies and series</b>: the Cinema interface opens. OK pauses, left and right skip back 10 s or forward 30 s. The remote's Play/Pause and fast-forward/rewind keys are supported.</li>
+      <li><b>Player options bar</b>: OK or Menu shows it. Audio track, subtitles (size, colour, position, offset), speed, picture format, next episode, record, MultiView, download. Subtitles are off at start by default.</li>
+      <li><b>Display styles</b>: Classic, Cinema or TV, chosen in settings.</li>
+    </ul>
+
+    <h2 id="tv-plus">TV features</h2>
+    <ul>
+      <li><b>Recording</b>: choice of storage (internal, USB or SD card), default duration, format, automatic deletion and a Recordings screen.</li>
+      <li><b>MultiView</b>: several channels on screen, with one connection per source.</li>
+      <li><b>Seen / unseen</b> and a maximum-quality option.</li>
+      <li><b>My videos</b>: network folders with SMB paths (for example <code>smb://NAS/Videos</code>).</li>
+      <li><b>Adult content</b>: optional 4-digit code, valid on Android, Windows and Linux.</li>
+      <li><b>Sound</b>: an audio diagnostic and output choice (stereo by default, automatic multichannel, Dolby or DTS passthrough), plus a player-specific volume.</li>
+      <li>Richer movie and series <b>pages</b>, a download icon per episode and “Download season”.</li>
+      <li><b>Setup from your phone</b>: sources, TMDB key and My videos are entered on the phone rather than with the remote.</li>
+      <li><b>History</b>: list of channels and titles you already watched.</li>
+    </ul>
 
     <h2 id="differences">What differs from the computer</h2>
     <ul>
       <li>Casting to a TV uses direct mode and does not handle local files: see <a href="cast.html">Casting to a TV</a>.</li>
-      <li>Recordings and downloads are stored in the app's folder. Android may interrupt a background app: keep Kastideo open and the device plugged in during a recording.</li>
+      <li>Recordings and downloads are stored in the app's folder (on a TV you can choose internal storage, a USB stick or an SD card). Android may interrupt a background app: keep Kastideo open and the device plugged in during a recording.</li>
       <li>No launch at sign-in. YouTube opens in the device's browser.</li>
     </ul>
 
     <h2 id="maj">Updates</h2>
-    <p>Kastideo tells you when a new version exists. Download the new APK and install it over the old one: your settings are kept.</p>
+    <p>Kastideo tells you when a new version exists. On Android TV, the update page works with the remote. All APKs share the same version number: arm64, v7a, x86_64 and universal install over each other, and the built-in update picks the APK that matches the device's processor. Your settings are kept.</p>
 
     <h2 id="depannage">Trouble?</h2>
     <ul>
-      <li>“App not installed”: try the universal APK, or check there is enough free space.</li>
+      <li>“App not installed”: this should no longer happen when updating over the old version. Otherwise, try the universal APK, or check there is enough free space.</li>
+      <li>No sound: open the audio diagnostic in settings and try the stereo output.</li>
       <li>The file does not open: use a file manager rather than the browser.</li>
       <li>A channel does not start: turn off the VPN and check the playback log (see <a href="fiabilite.html#journal">Fast, stable and frugal</a>).</li>
     </ul>
@@ -329,6 +371,7 @@ VERSIONS = [
       <li>Ouvrez l'invitation, puis installez <b>Kastideo</b> depuis TestFlight.</li>
     </ol>
     <p>Les mises à jour arrivent aussi par TestFlight. Vos retours sont précieux : le journal de lecture se partage depuis Réglages &gt; À propos.</p>
+    <p>Pas encore de source ? Le bouton <b>Essayer la démo</b> charge une playlist libre de droits pour découvrir l'application.</p>
 
     <h2 id="demarrer">Premier lancement</h2>
     <p>Lisez et acceptez l'avertissement, puis appuyez sur <b>Ajouter une source</b> (Xtream Codes ou liste M3U). Vous pouvez aussi importer votre configuration depuis un Mac, un PC ou un appareil Android : sources, favoris et catégories. Kastideo ne fournit aucune chaîne : le contenu vient de vos sources, dont vous devez vérifier la légalité. Voir <a href="guide-m3u.html">Lire une playlist M3U</a>.</p>
@@ -367,6 +410,7 @@ VERSIONS = [
       <li>Open the invitation, then install <b>Kastideo</b> from TestFlight.</li>
     </ol>
     <p>Updates also arrive through TestFlight. Your feedback is valuable: the playback log can be shared from Settings &gt; About.</p>
+    <p>No source yet? The <b>Try the demo</b> button loads a royalty-free playlist so you can discover the app.</p>
 
     <h2 id="demarrer">First launch</h2>
     <p>Read and accept the notice, then tap <b>Add a source</b> (Xtream Codes or M3U list). You can also import your configuration from a Mac, a PC or an Android device: sources, favourites and categories. Kastideo provides no channels: content comes from your sources, whose legality you must check. See <a href="guide-m3u.html">Play an M3U playlist</a>.</p>
@@ -415,6 +459,8 @@ VERSIONS = [
       <li>Ouvrez l'invitation, puis installez <b>Kastideo</b> depuis TestFlight.</li>
     </ol>
     <p>Les mises à jour arrivent aussi par TestFlight. Vos retours sont précieux.</p>
+    <p>Pas encore de source ? Le bouton <b>Essayer la démo</b> charge une playlist libre de droits pour découvrir l'application.</p>
+    <p>Vous pouvez aussi envoyer votre configuration depuis l'iPhone vers l'Apple TV par le réseau local, sans saisir d'adresse à la télécommande.</p>
 
     <h2 id="attendant">En attendant</h2>
     <ul>
@@ -434,6 +480,8 @@ VERSIONS = [
       <li>Open the invitation, then install <b>Kastideo</b> from TestFlight.</li>
     </ol>
     <p>Updates also arrive through TestFlight. Your feedback is valuable.</p>
+    <p>No source yet? The <b>Try the demo</b> button loads a royalty-free playlist so you can discover the app.</p>
+    <p>You can also send your configuration from the iPhone to the Apple TV over the local network, without typing an address with the remote.</p>
 
     <h2 id="attendant">In the meantime</h2>
     <ul>

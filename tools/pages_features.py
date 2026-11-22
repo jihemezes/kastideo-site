@@ -186,6 +186,9 @@ FEATURES = [
     <h2 id="categories">Catégories et ordre</h2>
     <p>Une fenêtre dédiée permet de réordonner, masquer et renommer les catégories de chaque section, de les trier de A à Z et de masquer par mot-clé. Sur Windows, Linux et Android, vous pouvez aussi arranger l'ordre des chaînes elles-mêmes, par glisser-déposer, les déplacer vers une autre catégorie ou une liste personnelle, et rétablir l'ordre d'origine.</p>
 
+    <h2 id="langue">Langue de l'application</h2>
+    <p>Sur Mac, Kastideo parle français, anglais, espagnol, allemand, italien et portugais (Brésil et Portugal). Il suit la langue du système et se rabat sur l'anglais si la vôtre n'est pas disponible. Pour en changer : Réglages &gt; Général &gt; Langue. L'aide et le texte légal sont traduits, avec des images adaptées à chaque langue.</p>
+
     <h2 id="sauvegarde">Sauvegarde et transfert</h2>
     <p>Un fichier de configuration regroupe vos sources, favoris, récents, catégories, interfaces et clé TMDB, avec les mots de passe si vous le décidez. Le format est le même sur Mac, Windows, Linux et Android : vous passez d'un ordinateur à l'autre en un clic, ou vous retrouvez tout après un changement de machine.</p>
 """,
@@ -217,6 +220,9 @@ FEATURES = [
 
     <h2 id="categories">Categories and order</h2>
     <p>A dedicated window lets you reorder, hide and rename the categories of each section, sort them A to Z and hide by keyword. On Windows, Linux and Android, you can also arrange the order of the channels themselves by drag and drop, move them to another category or a personal list, and restore the original order.</p>
+
+    <h2 id="langue">App language</h2>
+    <p>On Mac, Kastideo speaks French, English, Spanish, German, Italian and Portuguese (Brazil and Portugal). It follows the system language and falls back to English if yours is not available. To change it: Settings &gt; General &gt; Language. The help and the legal text are translated, with images adapted to each language.</p>
 
     <h2 id="sauvegarde">Backup and transfer</h2>
     <p>One configuration file gathers your sources, favourites, recents, categories, interfaces and TMDB key, with passwords if you decide so. The format is the same on Mac, Windows, Linux and Android: you move from one computer to another in one click, or restore everything after changing machines.</p>

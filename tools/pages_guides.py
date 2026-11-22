@@ -220,13 +220,16 @@ ATV_FR = """    <h1>Installer Kastideo sur Android TV et Google TV</h1>
       <li>Les flèches déplacent la sélection, OK valide, Retour revient en arrière.</li>
       <li>Pour le direct, l'interface TV s'ouvre : haut et bas (ou Chaîne +/−) changent de chaîne, les chiffres saisissent un numéro, gauche ouvre la liste des chaînes.</li>
       <li>Pour les films et séries, l'interface Cinéma s'ouvre : OK met en pause, gauche et droite reculent de 10 s ou avancent de 30 s.</li>
+      <li>Dans le lecteur, OK ou Menu affiche les options : audio, sous-titres, vitesse, format, épisode suivant, enregistrer, MultiVue.</li>
+      <li>Le guide TV, les réglages et les écrans Enregistrements et MultiVue se parcourent aussi à la télécommande. Voir <a href="android.html#telecommande">Kastideo pour Android et Android TV</a>.</li>
+      <li>Pas de son ? Ouvrez le diagnostic audio dans les réglages et choisissez la sortie : stéréo (par défaut), multicanal automatique ou Dolby/DTS.</li>
     </ul>
 
     <h2 id="source">4. Ajouter votre source</h2>
-    <p>Saisir une adresse longue à la télécommande est pénible. Le plus confortable : configurez Kastideo sur un ordinateur, exportez le fichier de sauvegarde, puis importez-le sur le téléviseur. Voir <a href="interfaces.html#sauvegarde">Interfaces et personnalisation</a>, ou <a href="sources.html">Vos sources</a>.</p>
+    <p>Saisir une adresse longue à la télécommande est pénible. Le plus confortable : configurez Kastideo sur un ordinateur, exportez le fichier de sauvegarde, puis importez-le sur le téléviseur. Voir <a href="interfaces.html#sauvegarde">Interfaces et personnalisation</a>, ou <a href="sources.html">Vos sources</a>. Vous pouvez aussi saisir les sources, la clé TMDB et Mes vidéos depuis votre téléphone.</p>
 
     <h2 id="maj">Mises à jour</h2>
-    <p>Les APK sont tous signés avec la même clé : installez le nouvel APK par-dessus l'ancien, vos réglages sont conservés.</p>
+    <p>Les APK sont signés avec la même clé et portent le même numéro de version : installez le nouvel APK par-dessus l'ancien, quel qu'il soit (arm64, v7a, universal). Vos réglages sont conservés. La mise à jour intégrée à l'application se pilote à la télécommande.</p>
 """
 ATV_EN = """    <h1>Install Kastideo on Android TV and Google TV</h1>
     <p class="page-lead">Kastideo is not on Google Play: you install it from an APK file. On a TV, three simple methods, without disabling the device's security.</p>
@@ -264,13 +267,16 @@ ATV_EN = """    <h1>Install Kastideo on Android TV and Google TV</h1>
       <li>Arrows move the selection, OK confirms, Back goes back.</li>
       <li>For live TV, the TV interface opens: up and down (or Channel +/−) change channel, digits enter a number, left opens the channel list.</li>
       <li>For movies and series, the Cinema interface opens: OK pauses, left and right skip back 10 s or forward 30 s.</li>
+      <li>In the player, OK or Menu shows the options: audio, subtitles, speed, format, next episode, record, MultiView.</li>
+      <li>The TV guide, settings and the Recordings and MultiView screens also work with the remote. See <a href="android.html#telecommande">Kastideo for Android and Android TV</a>.</li>
+      <li>No sound? Open the audio diagnostic in settings and choose the output: stereo (default), automatic multichannel or Dolby/DTS.</li>
     </ul>
 
     <h2 id="source">4. Add your source</h2>
-    <p>Typing a long address with a remote is tedious. The most comfortable way: set Kastideo up on a computer, export the backup file, then import it on the TV. See <a href="interfaces.html#sauvegarde">Interfaces and personalisation</a>, or <a href="sources.html">Your sources</a>.</p>
+    <p>Typing a long address with a remote is tedious. The most comfortable way: set Kastideo up on a computer, export the backup file, then import it on the TV. See <a href="interfaces.html#sauvegarde">Interfaces and personalisation</a>, or <a href="sources.html">Your sources</a>. You can also enter sources, the TMDB key and My videos from your phone.</p>
 
     <h2 id="maj">Updates</h2>
-    <p>All APKs are signed with the same key: install the new APK over the old one, your settings are kept.</p>
+    <p>All APKs are signed with the same key and share the same version number: install the new APK over the old one, whichever it is (arm64, v7a, universal). Your settings are kept. The in-app update works with the remote.</p>
 """
 
 # --------------------------------------------------------------- Raspberry Pi

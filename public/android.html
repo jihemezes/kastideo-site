@@ -108,21 +108,42 @@
     <p>Le menu ☰ ouvre les sections. Un appui long sur une chaîne, un film ou un épisode ouvre le menu (favori, enregistrer, replay…). Dans le lecteur, un appui affiche la barre ; un double appui à gauche recule de 10 s, à droite avance de 30 s, au centre met en pause ; glisser verticalement règle le volume (à droite) ou la luminosité (à gauche). En paysage, la chaîne passe en plein écran.</p>
 
     <h2 id="telecommande">À la télécommande</h2>
-    <p>Sur Android TV, les flèches déplacent la sélection, OK valide et Retour revient en arrière. Pour le direct, l'interface TV s'ouvre par défaut : haut et bas (ou Chaîne +/−) changent de chaîne, les chiffres saisissent un numéro, gauche ouvre la liste des chaînes. Pour les films et séries, l'interface Cinéma s'ouvre : OK met en pause, gauche et droite reculent de 10 s ou avancent de 30 s. Les touches Lecture/Pause et Avance/Retour rapide sont prises en charge.</p>
+    <p>Sur Android TV, tout se fait sans toucher l'écran : les flèches déplacent la sélection, OK valide et Retour revient en arrière. L'accueil, le guide TV, les réglages et les écrans de gestion sont conçus pour la télécommande, comme sur Apple TV.</p>
+    <ul>
+      <li><b>Direct</b> : l'interface TV s'ouvre par défaut. Haut et bas (ou Chaîne +/−) changent de chaîne, les chiffres saisissent un numéro, gauche ouvre la liste des chaînes.</li>
+      <li><b>Guide TV</b> : une grille à parcourir à la télécommande, avec replay, enregistrement et alerte sur chaque émission.</li>
+      <li><b>Films et séries</b> : l'interface Cinéma s'ouvre. OK met en pause, gauche et droite reculent de 10 s ou avancent de 30 s. Les touches Lecture/Pause et Avance/Retour rapide sont prises en charge.</li>
+      <li><b>Barre d'options du lecteur</b> : OK ou Menu l'affiche. Piste audio, sous-titres (taille, couleur, position, décalage), vitesse, format d'image, épisode suivant, enregistrer, MultiVue, télécharger. Les sous-titres sont désactivés au démarrage par défaut.</li>
+      <li><b>Styles d'affichage</b> : Classique, Cinéma ou TV, au choix dans les réglages.</li>
+    </ul>
+
+    <h2 id="tv-plus">Fonctions du téléviseur</h2>
+    <ul>
+      <li><b>Enregistrer</b> : choix du stockage (interne, USB ou carte SD), durée par défaut, format, suppression automatique et écran Enregistrements.</li>
+      <li><b>MultiVue</b> : plusieurs chaînes à l'écran, avec une connexion par source.</li>
+      <li><b>Vu / non vu</b> et option de qualité maximale.</li>
+      <li><b>Mes vidéos</b> : dossiers du réseau avec des chemins SMB (par exemple <code>smb://NAS/Vidéos</code>).</li>
+      <li><b>Contenu adulte</b> : code à 4 chiffres facultatif, valable sur Android, Windows et Linux.</li>
+      <li><b>Son</b> : un diagnostic audio et le choix de la sortie (stéréo par défaut, multicanal automatique, Dolby ou DTS en passthrough), plus un volume propre au lecteur.</li>
+      <li><b>Fiches</b> de films et séries plus riches, icône de téléchargement par épisode et « Télécharger la saison ».</li>
+      <li><b>Configuration depuis le téléphone</b> : sources, clé TMDB et Mes vidéos se saisissent sur le téléphone plutôt qu'à la télécommande.</li>
+      <li><b>Historiques</b> : liste des chaînes et contenus déjà regardés.</li>
+    </ul>
 
     <h2 id="differences">Ce qui change par rapport à l'ordinateur</h2>
     <ul>
       <li>La diffusion vers un téléviseur se fait en mode direct et ne gère pas les fichiers locaux : voir <a href="/cast">Envoyer à la télévision</a>.</li>
-      <li>Les enregistrements et téléchargements sont rangés dans le dossier de l'application. Android peut interrompre une application en arrière-plan : gardez Kastideo ouvert et l'appareil branché pendant un enregistrement.</li>
+      <li>Les enregistrements et téléchargements sont rangés dans le dossier de l'application (sur téléviseur, vous pouvez choisir le stockage interne, une clé USB ou une carte SD). Android peut interrompre une application en arrière-plan : gardez Kastideo ouvert et l'appareil branché pendant un enregistrement.</li>
       <li>Pas de lancement à l'ouverture de session. YouTube s'ouvre dans le navigateur de l'appareil.</li>
     </ul>
 
     <h2 id="maj">Mises à jour</h2>
-    <p>Kastideo vous prévient quand une nouvelle version existe. Téléchargez le nouvel APK et installez-le par-dessus : vos réglages sont conservés.</p>
+    <p>Kastideo vous prévient quand une nouvelle version existe. Sur Android TV, la page de mise à jour se pilote à la télécommande. Tous les APK portent le même numéro de version : arm64, v7a, x86_64 et universal s'installent les uns par-dessus les autres, et la mise à jour intégrée choisit l'APK adapté au processeur de l'appareil. Vos réglages sont conservés.</p>
 
     <h2 id="depannage">Un souci ?</h2>
     <ul>
-      <li>« Application non installée » : essayez l'APK universal, ou vérifiez qu'il reste de la place.</li>
+      <li>« Application non installée » : cela ne devrait plus arriver en mettant à jour par-dessus. Sinon, essayez l'APK universal, ou vérifiez qu'il reste de la place.</li>
+      <li>Pas de son : ouvrez le diagnostic audio dans les réglages et essayez la sortie stéréo.</li>
       <li>Le fichier ne s'ouvre pas : utilisez un gestionnaire de fichiers plutôt que le navigateur.</li>
       <li>Une chaîne ne démarre pas : coupez le VPN et consultez le Journal de lecture (voir <a href="/fiabilite#journal">Rapide, stable et sobre</a>).</li>
     </ul>
