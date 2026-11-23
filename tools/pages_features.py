@@ -522,7 +522,7 @@ FEATURES = [
     <p>Une série s'ouvre sur sa fiche avec ses saisons et ses épisodes. Les titres et résumés des épisodes sont localisés quand TMDB les fournit. Vous pouvez télécharger une saison ou la série entière pour la regarder hors connexion.</p>
 
     <h2 id="reprise">Reprise de lecture</h2>
-    <p>Kastideo mémorise votre position. À la réouverture, la lecture reprend là où vous vous étiez arrêté, avec un message proposant de recommencer au début. Des barres de progression apparaissent dans les listes, sur les affiches et dans les épisodes. Vous pouvez désactiver la mémorisation ou effacer les positions.</p>
+    <p>Kastideo mémorise votre position. À la réouverture, la lecture reprend là où vous vous étiez arrêté, avec un message proposant de recommencer au début. Des barres de progression apparaissent dans les listes, sur les affiches et dans les épisodes. Vous pouvez désactiver la mémorisation ou effacer les positions. Dans Réglages &gt; Historiques, vous pouvez aussi vider les récents, les vus et les reprises de lecture, sans toucher aux favoris, aux sources ni aux réglages.</p>
     <p>Avec Jellyfin, Emby et Plex, la position et le statut « vu » sont partagés dans les deux sens : un film commencé dans Kastideo se reprend sur le téléviseur, et inversement.</p>
 
     <h2 id="trouver">Trouver quelque chose à regarder</h2>
@@ -547,7 +547,7 @@ FEATURES = [
     <p>A series opens on its page with its seasons and episodes. Episode titles and plots are localised when TMDB provides them. You can download a season or the whole series to watch offline.</p>
 
     <h2 id="reprise">Resume playback</h2>
-    <p>Kastideo remembers your position. When you reopen an item, playback resumes where you stopped, with a message offering to start over. Progress bars appear in lists, on posters and in episodes. You can turn off memorisation or erase positions.</p>
+    <p>Kastideo remembers your position. When you reopen an item, playback resumes where you stopped, with a message offering to start over. Progress bars appear in lists, on posters and in episodes. You can turn off memorisation or erase positions. In Settings &gt; History, you can also clear recents, watched marks and resume positions, without touching favourites, sources or settings.</p>
     <p>With Jellyfin, Emby and Plex, position and “watched” status are shared both ways: a movie started in Kastideo resumes on the TV, and the other way round.</p>
 
     <h2 id="trouver">Finding something to watch</h2>

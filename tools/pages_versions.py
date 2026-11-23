@@ -266,7 +266,8 @@ VERSIONS = [
       <li><b>Son</b> : un diagnostic audio et le choix de la sortie (stéréo par défaut, multicanal automatique, Dolby ou DTS en passthrough), plus un volume propre au lecteur.</li>
       <li><b>Fiches</b> de films et séries plus riches, icône de téléchargement par épisode et « Télécharger la saison ».</li>
       <li><b>Configuration depuis le téléphone</b> : sources, clé TMDB et Mes vidéos se saisissent sur le téléphone plutôt qu'à la télécommande.</li>
-      <li><b>Historiques</b> : liste des chaînes et contenus déjà regardés.</li>
+      <li><b>Cinéma, « Voir tout »</b> : chaque rangée commence et finit par une vignette Voir tout, qui ouvre tous les contenus en grille avec un tri (ordre du fournisseur, A à Z, ajout récent, année). Au-delà de 25 catégories, une dernière rangée Toutes les catégories ouvre les autres.</li>
+      <li><b>Historiques</b> : dans les Réglages, vider les récents ou les vus et les reprises de lecture, sans toucher aux favoris ni aux sources.</li>
     </ul>
 
     <h2 id="differences">Ce qui change par rapport à l'ordinateur</h2>
@@ -329,7 +330,8 @@ VERSIONS = [
       <li><b>Sound</b>: an audio diagnostic and output choice (stereo by default, automatic multichannel, Dolby or DTS passthrough), plus a player-specific volume.</li>
       <li>Richer movie and series <b>pages</b>, a download icon per episode and “Download season”.</li>
       <li><b>Setup from your phone</b>: sources, TMDB key and My videos are entered on the phone rather than with the remote.</li>
-      <li><b>History</b>: list of channels and titles you already watched.</li>
+      <li><b>Cinema, “See all”</b>: each row starts and ends with a See all tile, which opens every title in a grid with sorting (provider order, A to Z, recently added, year). Beyond 25 categories, a last All categories row opens the others.</li>
+      <li><b>History</b>: in Settings, clear recents or watched marks and resume positions, without touching favourites or sources.</li>
     </ul>
 
     <h2 id="differences">What differs from the computer</h2>
