@@ -267,6 +267,7 @@ VERSIONS = [
       <li><b>Fiches</b> de films et séries plus riches, icône de téléchargement par épisode et « Télécharger la saison ».</li>
       <li><b>Configuration depuis le téléphone</b> : sources, clé TMDB et Mes vidéos se saisissent sur le téléphone plutôt qu'à la télécommande.</li>
       <li><b>Cinéma, « Voir tout »</b> : chaque rangée commence et finit par une vignette Voir tout, qui ouvre tous les contenus en grille avec un tri (ordre du fournisseur, A à Z, ajout récent, année). Au-delà de 25 catégories, une dernière rangée Toutes les catégories ouvre les autres.</li>
+      <li><b>Titres longs</b> : le nom d'un bouton ou d'une ligne qui ne tient pas défile quand il est sélectionné, au lieu d'être coupé.</li>
       <li><b>Historiques</b> : dans les Réglages, vider les récents ou les vus et les reprises de lecture, sans toucher aux favoris ni aux sources.</li>
     </ul>
 
@@ -284,6 +285,7 @@ VERSIONS = [
     <ul>
       <li>« Application non installée » : cela ne devrait plus arriver en mettant à jour par-dessus. Sinon, essayez l'APK universal, ou vérifiez qu'il reste de la place.</li>
       <li>Pas de son : ouvrez le diagnostic audio dans les réglages et essayez la sortie stéréo.</li>
+      <li>Erreur 520 ou liste qui ne charge pas alors que l'abonnement marche ailleurs : activez « Forcer IPv4 » dans Réglages &gt; Lecture (voir <a href="guide-ipv4.html">Erreur 520 : forcer l'IPv4</a>).</li>
       <li>Le fichier ne s'ouvre pas : utilisez un gestionnaire de fichiers plutôt que le navigateur.</li>
       <li>Une chaîne ne démarre pas : coupez le VPN et consultez le Journal de lecture (voir <a href="fiabilite.html#journal">Rapide, stable et sobre</a>).</li>
     </ul>
@@ -331,6 +333,7 @@ VERSIONS = [
       <li>Richer movie and series <b>pages</b>, a download icon per episode and “Download season”.</li>
       <li><b>Setup from your phone</b>: sources, TMDB key and My videos are entered on the phone rather than with the remote.</li>
       <li><b>Cinema, “See all”</b>: each row starts and ends with a See all tile, which opens every title in a grid with sorting (provider order, A to Z, recently added, year). Beyond 25 categories, a last All categories row opens the others.</li>
+      <li><b>Long titles</b>: the name of a button or row that does not fit scrolls when selected, instead of being cut off.</li>
       <li><b>History</b>: in Settings, clear recents or watched marks and resume positions, without touching favourites or sources.</li>
     </ul>
 
@@ -348,6 +351,7 @@ VERSIONS = [
     <ul>
       <li>“App not installed”: this should no longer happen when updating over the old version. Otherwise, try the universal APK, or check there is enough free space.</li>
       <li>No sound: open the audio diagnostic in settings and try the stereo output.</li>
+      <li>Error 520 or a list that will not load while the subscription works elsewhere: turn on “Force IPv4” in Settings &gt; Playback (see <a href="guide-ipv4.html">Error 520: force IPv4</a>).</li>
       <li>The file does not open: use a file manager rather than the browser.</li>
       <li>A channel does not start: turn off the VPN and check the playback log (see <a href="fiabilite.html#journal">Fast, stable and frugal</a>).</li>
     </ul>

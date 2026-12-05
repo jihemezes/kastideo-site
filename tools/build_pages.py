@@ -32,7 +32,7 @@ import illustrations  # noqa: E402
 
 PUB = os.path.join(ROOT, "public")
 SITE = "https://kastideo.com"
-LASTMOD = "2026-11-23"
+LASTMOD = "2026-12-05"
 LANGS = ("fr", "en")
 
 LEGAL = [
@@ -243,6 +243,8 @@ MENU_NAMES = {
     "guide-films-series": ("Fiches films et séries (TMDB)", "Film and series details (TMDB)"),
     "guide-epg-replay": ("Guide TV et replay", "TV guide and replay"),
     "guide-enregistrer": ("Enregistrer une émission", "Record a programme"),
+    "guide-ipv4": ("Erreur 520 : forcer l'IPv4", "Error 520: force IPv4"),
+    "guide-listes-m3u-publiques": ("Listes M3U publiques", "Public M3U lists"),
 }
 EXTRA_INSTALL = [("ios", "iPhone et iPad (test)", "iPhone and iPad (testing)"), ("apple-tv", "Apple TV (test)", "Apple TV (testing)")]
 

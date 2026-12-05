@@ -13,7 +13,7 @@ M3U_FR = """    <h1>Lire une playlist M3U</h1>
       <li>Kastideo installé sur votre appareil (étape 1).</li>
     </ul>
     <p>Kastideo ne fournit aucune chaîne : la playlist vient de vous, et vous devez vérifier que son contenu est légal.</p>
-    <div class="callout"><b class="label">Pour essayer sans abonnement</b><p>Des listes communautaires de flux publics existent, par exemple le dépôt <a href="https://github.com/iptv-org/iptv" target="_blank" rel="noopener">iptv-org/iptv</a> sur GitHub, qui ne contient que des liens et aucune vidéo. Kastideo n'est lié à ce projet d'aucune façon, ne fournit ni ne garantit aucun de ces flux, et leur disponibilité comme leur légalité ne sont pas vérifiées par Kastideo. Vous restez responsable de vérifier que leur usage est légal dans votre pays, et de respecter les droits des ayants droit.</p></div>
+    <div class="callout"><b class="label">Pour essayer sans abonnement</b><p>Des listes communautaires de flux publics existent, par exemple le dépôt <a href="https://github.com/iptv-org/iptv" target="_blank" rel="noopener">iptv-org/iptv</a> sur GitHub, qui ne contient que des liens et aucune vidéo. Kastideo n'est lié à ce projet d'aucune façon, ne fournit ni ne garantit aucun de ces flux, et leur disponibilité comme leur légalité ne sont pas vérifiées par Kastideo. Vous restez responsable de vérifier que leur usage est légal dans votre pays, et de respecter les droits des ayants droit. Les adresses de listes (France, anglais, allemand, italien, espagnol) sont réunies dans <a href="guide-listes-m3u-publiques.html">Des listes M3U publiques pour essayer</a>.</p></div>
 
     <h2 id="installer">1. Installer Kastideo</h2>
     <ul>
@@ -59,7 +59,7 @@ M3U_EN = """    <h1>Play an M3U playlist</h1>
       <li>Kastideo installed on your device (step 1).</li>
     </ul>
     <p>Kastideo provides no channels: the playlist comes from you, and you must check that its content is legal.</p>
-    <div class="callout"><b class="label">To try without a subscription</b><p>Community lists of public streams exist, for example the <a href="https://github.com/iptv-org/iptv" target="_blank" rel="noopener">iptv-org/iptv</a> repository on GitHub, which contains only links and no video. Kastideo is not affiliated with that project in any way, provides or guarantees none of these streams, and does not verify their availability or their legality. You remain responsible for checking that using them is legal in your country, and for respecting rights holders.</p></div>
+    <div class="callout"><b class="label">To try without a subscription</b><p>Community lists of public streams exist, for example the <a href="https://github.com/iptv-org/iptv" target="_blank" rel="noopener">iptv-org/iptv</a> repository on GitHub, which contains only links and no video. Kastideo is not affiliated with that project in any way, provides or guarantees none of these streams, and does not verify their availability or their legality. You remain responsible for checking that using them is legal in your country, and for respecting rights holders. The addresses of lists for France, English, German, Italian and Spanish are gathered in <a href="guide-listes-m3u-publiques.html">Public M3U lists to try</a>.</p></div>
 
     <h2 id="installer">1. Install Kastideo</h2>
     <ul>
@@ -461,6 +461,8 @@ GUIDES = [
 
 from pages_guides2 import GUIDES2  # noqa: E402
 GUIDES += GUIDES2
+from pages_guides3 import GUIDES3  # noqa: E402
+GUIDES += GUIDES3
 
 # ------------------------------------------------------------------- Nouveautés
 from history import history_html  # noqa: E402

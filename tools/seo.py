@@ -17,6 +17,18 @@ META = {
         "en": ("TV guide and replay (catch-up): watch a past programme",
                "Set up the XMLTV TV guide and backup guide in Kastideo, read the grid and watch a programme up to 14 days back."),
     },
+    "guide-ipv4": {
+        "fr": ("Erreur 520 en IPTV : forcer l'IPv4 dans Kastideo",
+               "Pourquoi certains fournisseurs IPTV ont besoin de l'IPv4, comment reconnaître l'erreur 520 et où activer Forcer IPv4 sur Mac, iPhone, Apple TV, Windows, Linux et Android."),
+        "en": ("IPTV error 520: force IPv4 in Kastideo",
+               "Why some IPTV providers need IPv4, how to recognise error 520 and where to turn on Force IPv4 on Mac, iPhone, Apple TV, Windows, Linux and Android."),
+    },
+    "guide-listes-m3u-publiques": {
+        "fr": ("Listes M3U publiques pour essayer Kastideo",
+               "Adresses de listes M3U publiques (iptv-org) pour essayer Kastideo sans abonnement : France, anglais, allemand, italien, espagnol, avec les précautions à prendre."),
+        "en": ("Public M3U lists to try Kastideo",
+               "Addresses of public M3U lists (iptv-org) to try Kastideo without a subscription: France, English, German, Italian, Spanish, with the precautions to take."),
+    },
     "guide-enregistrer": {
         "fr": ("Enregistrer une émission de TV avec Kastideo",
                "Enregistrer le direct, programmer une émission, télécharger un film la nuit et retrouver vos fichiers dans Kastideo."),

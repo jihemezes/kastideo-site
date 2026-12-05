@@ -5,8 +5,8 @@
 """
 
 HISTORY = [
-    ("1.19", "2026-11-15", "Aide en 6 langues avec images localisées, bandeau de mise à jour du catalogue, corrections YouTube et du son (bandeau « Réactiver le son »).",
-     "Help in 6 languages with localised images, catalogue-update banner, YouTube and sound fixes (“Turn sound back on” banner)."),
+    ("1.19", "2026-11-15", "Aide en 6 langues avec images localisées, bandeau de mise à jour du catalogue, corrections YouTube et du son (bandeau « Réactiver le son »), réglage « Forcer IPv4 » pour les fournisseurs qui répondent en erreur 520 en IPv6, et plusieurs essais quand une chaîne est refusée.",
+     "Help in 6 languages with localised images, catalogue-update banner, YouTube and sound fixes (“Turn sound back on” banner), a “Force IPv4” setting for providers that answer with a 520 error over IPv6, and several retries when a channel is refused."),
     ("1.18", "2026-11-15", "Kastideo parle espagnol, allemand, italien et portugais (Brésil et Portugal) en plus du français et de l'anglais : la langue du système est suivie, réglable dans Réglages > Général > Langue.",
      "Kastideo speaks Spanish, German, Italian and Portuguese (Brazil and Portugal) on top of French and English: the system language is followed, adjustable in Settings > General > Language."),
     ("1.17", "2026-11-12", "Synchronisation iCloud entre Mac, iPhone et iPad : sources, favoris, reprise de lecture, catégories et fiches, avec les mots de passe chiffrés au choix.",
