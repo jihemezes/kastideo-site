@@ -60,3 +60,7 @@ Loupe dans le menu (raccourci `/` ou Ctrl/Cmd+K). `tools/build_pages.py` génèr
 
 - Le bandeau (`top_header()` dans `tools/build_pages.py`) est commun à toutes les pages, accueil compris (`<!--@@HEADER@@-->` dans `tools/src/index.body.html`) : verre dépoli collant, menu Guides (colonnes Installer / Configurer / Utiliser générées depuis `GUIDES` et `MENU_NAMES`), panneau mobile, bouton Télécharger. Comportement dans `initHeader()` de `public/site.js`.
 - Chaque guide de `tools/pages_guides.py` / `tools/pages_guides2.py` porte une clé `cat` (`install`, `setup`, `use`) ; la page `/guides` est générée par `_guides_index()`. Pour ajouter un guide : l'ajouter à la liste, puis lui donner un nom court dans `MENU_NAMES` et une entrée dans `tools/seo.py`.
+
+## Annoncer une nouveauté (autocollant d'accueil)
+
+L'autocollant orange-rose et la pastille « Nouveau » en haut de la page d'accueil sont réglés dans `tools/highlight.py` (dictionnaire `HIGHLIGHT` : mot du haut, titre court, texte du bas, phrase de la pastille, lien, icône `phone`, `tv`, `apple` ou `star`, en français et en anglais). Pour une nouvelle annonce, modifier ce dictionnaire puis lancer `python3 tools/build_pages.py`. `HIGHLIGHT = None` retire tout. Sur mobile, seul l'autocollant (version compacte) est affiché.
