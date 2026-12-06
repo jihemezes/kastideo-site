@@ -34,7 +34,7 @@ def sticker_html():
     ico = ICONS[h.get("icon", "star")]
     return (
         f'<a class="sticker" href="{h["href"]}" aria-label="{h["label"][0]} : {h["title"][0]}">'
-        f'<svg class="st-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false">{ico}</svg>'
+        f'<svg class="st-ico" width="30" height="30" viewBox="0 0 24 24" aria-hidden="true" focusable="false">{ico}</svg>'
         f'<span class="st-label" {_a(*h["label"])}>{h["label"][0]}</span>'
         f'<span class="st-title" {_a(*h["title"])}>{h["title"][0]}</span>'
         f'<span class="st-sub" {_a(*h["sub"])}>{h["sub"][0]} →</span></a>'
