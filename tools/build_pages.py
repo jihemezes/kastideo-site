@@ -32,7 +32,7 @@ import illustrations  # noqa: E402
 
 PUB = os.path.join(ROOT, "public")
 SITE = "https://kastideo.com"
-LASTMOD = "2026-12-05"
+LASTMOD = "2026-12-06"
 LANGS = ("fr", "en")
 
 LEGAL = [

@@ -50,6 +50,13 @@ def _telecharger(lang):
       <p class="actions"><a class="btn primary" href="mailto:contact@kastideo.com?subject=Invitation%20TestFlight%20Kastideo">Demander une invitation</a><a class="btn ghost" href="ios.html">iPhone et iPad</a><a class="btn ghost" href="apple-tv.html">Apple TV</a></p>
     </aside>
 
+    <aside class="promo slim" id="android-phone" aria-labelledby="t-aphone">
+      <p class="tag">Nouveau · aperçu</p>
+      <h2 id="t-aphone">Une interface faite pour les smartphones Android</h2>
+      <p>Onglets en bas, lecture en arrière-plan avec notification, image dans l'image, mini-lecteur et lecteur adapté au téléphone. Installez l'APK <b>arm64-v8a</b> (cas le plus courant) ci-dessous.</p>
+      <p class="actions"><a class="btn ghost" href="android.html#telephone">Découvrir la version smartphone</a></p>
+    </aside>
+
     <p class="versions-now">Dernières versions : Mac <b data-ver="mac">…</b> · Windows et Linux <b data-ver="desktop">…</b> · Android <b data-ver="android">…</b></p>
 
     <h2 id="choisir">Quel fichier pour quel appareil</h2>
@@ -86,6 +93,13 @@ Invoke-WebRequest https://kastideo.com/dl/windows -OutFile Kastideo-setup.exe</c
       <h2 id="t-apple">Kastideo is coming to iPhone, iPad and Apple TV</h2>
       <p>Live TV, the TV guide, replay, your films and series, MultiVue, and iCloud sync with your Mac: find Kastideo on your Apple devices. The versions for iPhone and iPad (iOS 17 or later) and for Apple TV are not on the App Store yet: try them through TestFlight, by invitation. We hope for a release soon, with no date announced.</p>
       <p class="actions"><a class="btn primary" href="mailto:contact@kastideo.com?subject=Kastideo%20TestFlight%20invitation">Request an invitation</a><a class="btn ghost" href="ios.html">iPhone and iPad</a><a class="btn ghost" href="apple-tv.html">Apple TV</a></p>
+    </aside>
+
+    <aside class="promo slim" id="android-phone" aria-labelledby="t-aphone">
+      <p class="tag">New · preview</p>
+      <h2 id="t-aphone">An interface made for Android smartphones</h2>
+      <p>Bottom tabs, background playback with a notification, picture in picture, a mini player and a player adapted to the phone. Install the <b>arm64-v8a</b> APK (the most common case) below.</p>
+      <p class="actions"><a class="btn ghost" href="android.html#telephone">Discover the smartphone version</a></p>
     </aside>
 
     <p class="versions-now">Latest versions: Mac <b data-ver="mac">…</b> · Windows and Linux <b data-ver="desktop">…</b> · Android <b data-ver="android">…</b></p>

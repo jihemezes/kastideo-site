@@ -145,9 +145,9 @@ META = {
     },
     "android": {
         "fr": ("Kastideo pour Android et Android TV : APK et installation",
-               "Installer Kastideo sur téléphone, tablette et Android TV : choix de l'APK, installation hors Google Play, gestes tactiles et télécommande."),
+               "Kastideo sur smartphone, tablette et Android TV : interface téléphone, lecture en arrière-plan, image dans l'image, choix de l'APK et télécommande."),
         "en": ("Kastideo for Android and Android TV: APK and installation",
-               "Install Kastideo on phone, tablet and Android TV: choosing the APK, installing outside Google Play, touch gestures and remote control."),
+               "Kastideo on smartphone, tablet and Android TV: phone interface, background playback, picture in picture, choosing the APK and remote control."),
     },
     "telecharger": {
         "fr": ("Télécharger Kastideo : Mac, Windows, Linux, Android",

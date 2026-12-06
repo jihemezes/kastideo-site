@@ -226,6 +226,7 @@ VERSIONS = [
         "desc": "Installer Kastideo sur Android et Android TV : choix de l'APK, installation hors Google Play, gestes tactiles et télécommande.",
         "fr": f"""    <h1>Kastideo pour Android et Android TV</h1>
     <p class="page-lead">Sur téléphone, tablette ou téléviseur (Google TV, Chromecast avec Google TV, Nvidia Shield, téléviseurs Philips, Sony, TCL). Version actuelle : <b data-ver="android">…</b>.</p>
+    <p class="new-note"><span class="new-pill">Nouveau</span> <a href="#telephone">Une interface faite pour les smartphones Android</a> : onglets en bas, lecture en arrière-plan, image dans l'image, mini-lecteur.</p>
 
     <h2 id="choisir">Quel APK choisir</h2>
     <div class="dl-grid">
@@ -243,8 +244,18 @@ VERSIONS = [
     </ol>
     <p><b>Sur un téléviseur Android TV</b> : installez l'application gratuite Downloader et saisissez l'adresse de l'APK, ou copiez l'APK sur une clé USB et ouvrez-le avec un gestionnaire de fichiers, ou envoyez-le depuis un téléphone avec « Send Files to TV ».</p>
 
-    <h2 id="telephone">Au doigt</h2>
-    <p>Le menu ☰ ouvre les sections. Un appui long sur une chaîne, un film ou un épisode ouvre le menu (favori, enregistrer, replay…). Dans le lecteur, un appui affiche la barre ; un double appui à gauche recule de 10 s, à droite avance de 30 s, au centre met en pause ; glisser verticalement règle le volume (à droite) ou la luminosité (à gauche). En paysage, la chaîne passe en plein écran.</p>
+    <h2 id="telephone">Sur smartphone</h2>
+    <p>Depuis la version 1.19.10, Kastideo a une interface pensée pour les écrans de téléphone (moins de 600 points de large). La tablette garde l'affichage large avec le menu ☰.</p>
+    <ul>
+      <li><b>Barre d'onglets en bas</b> : Accueil, Direct, Films, Séries et Plus (Favoris, Récents, Guide TV, MultiVue, YouTube, Enregistrements, Mes vidéos, Réglages, Aide).</li>
+      <li><b>Lecture en arrière-plan</b> : la chaîne ou le film continue quand l'écran s'éteint ou que vous changez d'application, avec une notification (pause/lecture, arrêter). Réglage « Continuer la lecture en arrière-plan », activé par défaut.</li>
+      <li><b>Image dans l'image</b> : quitter l'application pendant une lecture ouvre une petite fenêtre vidéo flottante, ou bouton ⧉ dans le lecteur.</li>
+      <li><b>Mini-lecteur</b> au-dessus de la barre d'onglets pendant une lecture : un appui rouvre le lecteur, avec pause et arrêt.</li>
+      <li><b>Lecteur adapté</b> : grands boutons sur deux lignes, bouton plein écran orange (il passe en paysage sans barres du système, un second appui revient en portrait), barre du direct différé compacte en portrait.</li>
+      <li><b>Écrans retravaillés</b> : réglages, guide TV (grille qui défile avec les logos de chaîne figés), fiches de films et séries, accueil, fenêtres de dialogue et bandeau de mise à jour tiennent dans la largeur du téléphone.</li>
+      <li><b>Vidéos du téléphone</b> : ajoutez celles de la galerie (Réglages &gt; Sources). Cast est pris en charge.</li>
+    </ul>
+    <p>Gestes dans le lecteur : un appui affiche la barre ; un double appui à gauche recule de 10 s, à droite avance de 30 s, au centre met en pause ; glisser verticalement règle le volume (à droite) ou la luminosité (à gauche). Un appui long sur une chaîne, un film ou un épisode ouvre le menu (favori, enregistrer, replay…). La version smartphone est une préversion : vos retours sont précieux.</p>
 
     <h2 id="telecommande">À la télécommande</h2>
     <p>Sur Android TV, tout se fait sans toucher l'écran : les flèches déplacent la sélection, OK valide et Retour revient en arrière. L'accueil, le guide TV, les réglages et les écrans de gestion sont conçus pour la télécommande, comme sur Apple TV.</p>
@@ -292,6 +303,7 @@ VERSIONS = [
 """,
         "en": f"""    <h1>Kastideo for Android and Android TV</h1>
     <p class="page-lead">On phone, tablet or TV (Google TV, Chromecast with Google TV, Nvidia Shield, Philips, Sony and TCL TVs). Current version: <b data-ver="android">…</b>.</p>
+    <p class="new-note"><span class="new-pill">New</span> <a href="#telephone">An interface made for Android smartphones</a>: bottom tabs, background playback, picture in picture, mini player.</p>
 
     <h2 id="choisir">Which APK to choose</h2>
     <div class="dl-grid">
@@ -309,8 +321,18 @@ VERSIONS = [
     </ol>
     <p><b>On an Android TV</b>: install the free Downloader app and type the APK address, or copy the APK onto a USB stick and open it with a file manager, or send it from a phone with “Send Files to TV”.</p>
 
-    <h2 id="telephone">By touch</h2>
-    <p>The ☰ menu opens the sections. A long press on a channel, movie or episode opens the menu (favourite, record, replay…). In the player, a tap shows the bar; a double-tap on the left skips back 10 s, on the right forward 30 s, in the centre pauses; a vertical swipe sets volume (right) or brightness (left). In landscape, the channel goes full screen.</p>
+    <h2 id="telephone">On a smartphone</h2>
+    <p>Since version 1.19.10, Kastideo has an interface designed for phone screens (under 600 points wide). Tablets keep the wide layout with the ☰ menu.</p>
+    <ul>
+      <li><b>Bottom tab bar</b>: Home, Live, Movies, Series and More (Favourites, Recents, TV guide, MultiView, YouTube, Recordings, My videos, Settings, Help).</li>
+      <li><b>Background playback</b>: the channel or movie keeps playing when the screen turns off or you switch apps, with a notification (play/pause, stop). The “Keep playing in the background” setting is on by default.</li>
+      <li><b>Picture in picture</b>: leaving the app during playback opens a small floating video window, or use the ⧉ button in the player.</li>
+      <li><b>Mini player</b> above the tab bar during playback: a tap reopens the player, with pause and stop.</li>
+      <li><b>Adapted player</b>: large buttons on two rows, an orange full-screen button (it switches to landscape without system bars, a second tap returns to portrait), and a compact time-shift bar in portrait.</li>
+      <li><b>Reworked screens</b>: settings, TV guide (scrolling grid with channel logos pinned), movie and series pages, home, dialogs and the update banner fit the phone's width.</li>
+      <li><b>Videos on your phone</b>: add the ones in the gallery (Settings &gt; Sources). Cast is supported.</li>
+    </ul>
+    <p>Gestures in the player: a tap shows the bar; a double-tap on the left skips back 10 s, on the right forward 30 s, in the centre pauses; a vertical swipe sets volume (right) or brightness (left). A long press on a channel, movie or episode opens the menu (favourite, record, replay…). The smartphone version is a preview: your feedback is valuable.</p>
 
     <h2 id="telecommande">With a remote</h2>
     <p>On Android TV, everything works without touching the screen: arrows move the selection, OK confirms and Back goes back. The home screen, TV guide, settings and management screens are designed for the remote, as on Apple TV.</p>

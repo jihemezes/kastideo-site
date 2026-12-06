@@ -440,3 +440,13 @@ html { scroll-padding-top: 84px; }
 
 .back-wrap { margin: 22px 0 0; }
 .back-wrap[hidden] { display: none; }
+
+/* Pastille « Nouveau » (version smartphone Android) */
+.new-pill { display: inline-block; font-size: 12px; font-weight: 800; letter-spacing: 0.04em; text-transform: uppercase; padding: 4px 11px; border-radius: 999px; color: #fff; background: linear-gradient(90deg, #cc2985, #ff9933); text-decoration: none; vertical-align: middle; }
+a.new-pill:hover { filter: brightness(1.1); }
+.new-line { margin: 0 0 14px; font-size: 15px; display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.new-line a:not(.new-pill) { color: var(--fg); text-decoration: underline; text-decoration-color: rgba(255, 255, 255, 0.4); text-underline-offset: 3px; }
+.new-note { margin: 0 0 18px; }
+.card .new-pill { margin-left: 6px; }
+.promo.slim { padding: 16px 20px; margin: 14px 0 8px; }
+.promo.slim h2 { font-size: clamp(18px, 2.4vw, 22px); }
