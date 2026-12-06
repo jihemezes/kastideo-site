@@ -547,7 +547,15 @@ def index_page(idx, lang):
     return localize(out, lang)
 
 
+def _asset_hash(name):
+    import hashlib
+    return hashlib.md5(open(os.path.join(ROOT, "public", name), "rb").read()).hexdigest()[:8]
+
+
 def write(path, text):
+    # Anti-cache : le navigateur recharge site.css / site.js dès qu'ils changent.
+    for name in ("site.css", "site.js"):
+        text = re.sub(r'(["/])%s"' % re.escape(name), r'\1%s?v=%s"' % (name, _asset_hash(name)), text)
     os.makedirs(os.path.dirname(path), exist_ok=True)
     open(path, "w", encoding="utf-8").write(text)
 
