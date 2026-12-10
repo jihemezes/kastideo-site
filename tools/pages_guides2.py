@@ -32,7 +32,7 @@ EPG_FR = """    <h1>Régler le guide TV et revoir un programme</h1>
       <li>Cliquez sur <b>Revoir</b>. Sur le programme en cours, <b>Revoir depuis le début</b> le relit depuis son commencement.</li>
       <li>Pendant la lecture, la barre du lecteur permet la pause et le déplacement. À la fin, Kastideo revient au direct de la chaîne (désactivable).</li>
     </ol>
-    <p>Le replay compte comme une connexion : il remplace la chaîne en cours, comme un changement de chaîne. Il dépend entièrement de votre abonnement.</p>
+    <p>Le replay compte comme une connexion : il remplace la chaîne en cours, comme un changement de chaîne. Il dépend entièrement de votre abonnement. Quand le guide XMLTV est incomplet, Kastideo le complète avec l'<b>archive du fournisseur</b> (jusqu'à 14 jours, chaîne par chaîne) et propose une <b>page Replay</b> (chaîne, puis jour, puis programme) depuis l'accueil.</p>
 
     <h2 id="reglages">5. Réglages du replay</h2>
     <p>Réglages &gt; Général &gt; <b>Replay</b> : activer ou non, nombre de jours de programmes passés gardés dans le guide (plus de jours demandent plus de mémoire), décalage de l'heure et retour au direct.</p>
@@ -75,7 +75,7 @@ EPG_EN = """    <h1>Set up the TV guide and watch a past programme</h1>
       <li>Click <b>Watch</b>. On the current programme, <b>Watch from the start</b> plays it from its beginning.</li>
       <li>During playback, the player bar allows pausing and seeking. At the end, Kastideo goes back to the live channel (this can be turned off).</li>
     </ol>
-    <p>Replay counts as one connection: it replaces the current channel, like a channel change. It depends entirely on your subscription.</p>
+    <p>Replay counts as one connection: it replaces the current channel, like a channel change. It depends entirely on your subscription. When the XMLTV guide is incomplete, Kastideo completes it with the provider's <b>archive</b> (up to 14 days, channel by channel) and offers a <b>Replay page</b> (channel, then day, then programme) from the home screen.</p>
 
     <h2 id="reglages">5. Replay settings</h2>
     <p>Settings &gt; General &gt; <b>Replay</b>: turn it on or off, how many days of past programmes are kept in the guide (more days need more memory), time offset and return to live.</p>

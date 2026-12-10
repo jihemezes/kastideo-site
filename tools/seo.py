@@ -17,6 +17,12 @@ META = {
         "en": ("TV guide and replay (catch-up): watch a past programme",
                "Set up the XMLTV TV guide and backup guide in Kastideo, read the grid and watch a programme up to 14 days back."),
     },
+    "guide-chaines-du-monde": {
+        "fr": ("Chaînes du monde : TV gratuite sans abonnement | Kastideo",
+               "Activez les Chaînes du monde dans Kastideo : des milliers de chaînes gratuites (iptv-org), pays, catégories, favoris, état en ligne, sur Mac, iPhone, Apple TV, Windows, Linux et Android."),
+        "en": ("World channels: free TV with no subscription | Kastideo",
+               "Turn on World channels in Kastideo: thousands of free channels (iptv-org), countries, categories, favourites, online status, on Mac, iPhone, Apple TV, Windows, Linux and Android."),
+    },
     "guide-ipv4": {
         "fr": ("Erreur 520 en IPTV : forcer l'IPv4 dans Kastideo",
                "Pourquoi certains fournisseurs IPTV ont besoin de l'IPv4, comment reconnaître l'erreur 520 et où activer Forcer IPv4 sur Mac, iPhone, Apple TV, Windows, Linux et Android."),

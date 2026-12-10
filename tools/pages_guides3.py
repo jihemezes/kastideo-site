@@ -183,3 +183,90 @@ GUIDES3 = [
      "blurb_fr": "France, anglais, allemand, italien, espagnol : les adresses et les précautions.",
      "blurb_en": "France, English, German, Italian, Spanish: the addresses and the precautions.", "fr": M3U_FR, "en": M3U_EN},
 ]
+
+
+WORLD_FR = """    <h1>Chaînes du monde : des milliers de chaînes gratuites, sans abonnement</h1>
+    <p class="page-lead">Kastideo propose une source intégrée de chaînes de télévision gratuites du monde entier. Pas d'adresse à coller, pas de compte : on l'active en un clic.</p>
+    <div class="callout"><b class="label">À savoir</b><p>La liste vient de la base libre <a href="https://github.com/iptv-org/iptv" target="_blank" rel="noopener">iptv-org</a>, tenue par une communauté indépendante : Kastideo n'est lié à ce projet d'aucune façon et ne garantit ni la disponibilité ni la légalité des flux. Vous restez responsable de vérifier que leur usage est légal dans votre pays.</p></div>
+
+    <h2 id="activer">1. Activer la source</h2>
+    <ul>
+      <li><b>Mac, Windows, Linux, Android</b> : Réglages &gt; Sources, puis activez <b>Chaînes du monde</b>.</li>
+      <li><b>iPhone et iPad</b> : Réglages &gt; Contenu.</li>
+      <li><b>Apple TV</b> : Réglages.</li>
+    </ul>
+    <p>La tuile <b>Chaînes du monde</b> apparaît alors sur l'accueil (sur Mac, aussi dans la barre latérale ; sur Apple TV, dans l'onglet <b>Monde</b> ; sur téléphone Android, aussi dans l'onglet Plus ; sur Android TV, c'est la cinquième tuile). Sans aucune source, l'écran de bienvenue vous la propose directement.</p>
+
+    <h2 id="ecran">2. L'écran Chaînes du monde</h2>
+    <ul>
+      <li><b>Pays avec drapeaux</b> (la France par défaut), <b>catégories</b> traduites et <b>langues</b>.</li>
+      <li><b>Recherche</b> dans tous les pays à la fois.</li>
+      <li><b>Favoris</b> : l'étoile ajoute la chaîne aux favoris du Direct. Sur télécommande, un appui long sur OK met en favori.</li>
+      <li><b>Pastilles</b> de catégorie par pays, et logos des chaînes.</li>
+    </ul>
+
+    <h2 id="etat">3. En ligne ou hors ligne</h2>
+    <p>La liste est testée chaque nuit, et Kastideo teste aussi sur votre appareil les chaînes affichées (résultat gardé 24 heures). Une pastille indique l'état : verte, grise ou orange. Les chaînes hors ligne sont masquées par défaut : le bouton <b>Hors ligne aussi</b> permet de les voir.</p>
+
+    <h2 id="lecture">4. Regarder</h2>
+    <ul>
+      <li>Les chaînes du monde ont leur <b>propre lecteur</b>, indépendant de votre abonnement : un enregistrement en cours sur l'abonnement ne les bloque pas, et le zapping reste dans la liste du monde.</li>
+      <li><b>Plein écran / mode cinéma</b> sur ordinateur : bouton du lecteur, double-clic ou F11 ; Échap revient à la liste.</li>
+      <li><b>MultiVue</b> : les chaînes du monde y forment une source à part, jusqu'à 4 écrans.</li>
+      <li><b>Pause et différé</b> sur les directs HLS (Mac, iPhone, iPad et Apple TV) lorsque le flux s'y prête.</li>
+    </ul>
+
+    <h2 id="limites">5. Ce qu'il faut attendre</h2>
+    <ul>
+      <li>Ce sont des flux publics : certains ne marchent plus, d'autres sont réservés à un pays. C'est normal.</li>
+      <li>Une chaîne ne démarre pas ? Essayez-en une autre, puis voyez <a href="guide-ipv4.html">Forcer l'IPv4</a> en cas d'erreur 520.</li>
+      <li>Ne les utilisez pas pour contourner une restriction géographique ou un droit de diffusion.</li>
+    </ul>
+    <p>Voir aussi : <a href="guide-listes-m3u-publiques.html">Des listes M3U publiques pour essayer</a>, <a href="guide-m3u.html">Lire une playlist M3U</a>.</p>
+"""
+
+WORLD_EN = """    <h1>World channels: thousands of free channels, no subscription</h1>
+    <p class="page-lead">Kastideo offers a built-in source of free TV channels from all over the world. No address to paste, no account: you turn it on with one click.</p>
+    <div class="callout"><b class="label">Good to know</b><p>The list comes from the open <a href="https://github.com/iptv-org/iptv" target="_blank" rel="noopener">iptv-org</a> database, maintained by an independent community: Kastideo is not affiliated with this project in any way and guarantees neither the availability nor the legality of the streams. You remain responsible for checking that using them is legal in your country.</p></div>
+
+    <h2 id="activer">1. Turn the source on</h2>
+    <ul>
+      <li><b>Mac, Windows, Linux, Android</b>: Settings &gt; Sources, then turn on <b>World channels</b>.</li>
+      <li><b>iPhone and iPad</b>: Settings &gt; Content.</li>
+      <li><b>Apple TV</b>: Settings.</li>
+    </ul>
+    <p>The <b>World channels</b> tile then appears on the home screen (on Mac, also in the sidebar; on Apple TV, in the <b>World</b> tab; on Android phones, also in the More tab; on Android TV, it is the fifth tile). With no source at all, the welcome screen offers it directly.</p>
+
+    <h2 id="ecran">2. The World channels screen</h2>
+    <ul>
+      <li><b>Countries with flags</b> (France by default), translated <b>categories</b> and <b>languages</b>.</li>
+      <li><b>Search</b> across all countries at once.</li>
+      <li><b>Favourites</b>: the star adds the channel to your Live favourites. With a remote, a long press on OK makes it a favourite.</li>
+      <li><b>Category badges</b> per country, and channel logos.</li>
+    </ul>
+
+    <h2 id="etat">3. Online or offline</h2>
+    <p>The list is tested every night, and Kastideo also tests the channels shown on your device (the result is kept for 24 hours). A badge shows the state: green, grey or orange. Offline channels are hidden by default: the <b>Offline too</b> button shows them.</p>
+
+    <h2 id="lecture">4. Watching</h2>
+    <ul>
+      <li>World channels have their <b>own player</b>, independent of your subscription: a recording in progress on the subscription does not block them, and channel surfing stays within the world list.</li>
+      <li><b>Full screen / cinema mode</b> on computers: player button, double-click or F11; Esc returns to the list.</li>
+      <li><b>MultiView</b>: world channels form a separate source there, up to 4 screens.</li>
+      <li><b>Pause and time-shift</b> on HLS live streams (Mac, iPhone, iPad and Apple TV) when the stream allows it.</li>
+    </ul>
+
+    <h2 id="limites">5. What to expect</h2>
+    <ul>
+      <li>These are public streams: some no longer work, others are limited to one country. That is normal.</li>
+      <li>A channel will not start? Try another one, then see <a href="guide-ipv4.html">Force IPv4</a> for a 520 error.</li>
+      <li>Do not use them to get around a geographic restriction or a broadcasting right.</li>
+    </ul>
+    <p>See also: <a href="guide-listes-m3u-publiques.html">Public M3U lists to try</a>, <a href="guide-m3u.html">Play an M3U playlist</a>.</p>
+"""
+
+GUIDES3.append({"slug": "guide-chaines-du-monde", "cat": "setup", "title_fr": "Chaînes du monde : TV gratuite sans abonnement",
+                "title_en": "World channels: free TV with no subscription",
+                "blurb_fr": "Une source intégrée de chaînes gratuites du monde entier : activation, écran, état en ligne.",
+                "blurb_en": "A built-in source of free channels from around the world: turning it on, the screen, online status.",
+                "fr": WORLD_FR, "en": WORLD_EN})

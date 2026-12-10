@@ -279,6 +279,8 @@ VERSIONS = [
       <li><b>Configuration depuis le téléphone</b> : sources, clé TMDB et Mes vidéos se saisissent sur le téléphone plutôt qu'à la télécommande.</li>
       <li><b>Cinéma, « Voir tout »</b> : chaque rangée commence et finit par une vignette Voir tout, qui ouvre tous les contenus en grille avec un tri (ordre du fournisseur, A à Z, ajout récent, année). Au-delà de 25 catégories, une dernière rangée Toutes les catégories ouvre les autres.</li>
       <li><b>Titres longs</b> : le nom d'un bouton ou d'une ligne qui ne tient pas défile quand il est sélectionné, au lieu d'être coupé.</li>
+      <li><b>Chaînes du monde</b> : une source gratuite intégrée (iptv-org), à activer dans Réglages &gt; Sources. Sur Android TV, c'est une tuile de l'accueil, avec un écran fait pour la télécommande. Voir <a href="guide-chaines-du-monde.html">Chaînes du monde</a>.</li>
+      <li><b>Écran au lancement</b> au choix, et interrupteur pour activer ou désactiver une source d'un clic.</li>
       <li><b>Historiques</b> : dans les Réglages, vider les récents ou les vus et les reprises de lecture, sans toucher aux favoris ni aux sources.</li>
     </ul>
 
@@ -356,6 +358,8 @@ VERSIONS = [
       <li><b>Setup from your phone</b>: sources, TMDB key and My videos are entered on the phone rather than with the remote.</li>
       <li><b>Cinema, “See all”</b>: each row starts and ends with a See all tile, which opens every title in a grid with sorting (provider order, A to Z, recently added, year). Beyond 25 categories, a last All categories row opens the others.</li>
       <li><b>Long titles</b>: the name of a button or row that does not fit scrolls when selected, instead of being cut off.</li>
+      <li><b>World channels</b>: a built-in free source (iptv-org), turned on in Settings &gt; Sources. On Android TV it is a home tile, with a screen made for the remote. See <a href="guide-chaines-du-monde.html">World channels</a>.</li>
+      <li><b>Launch screen</b> of your choice, and a switch to turn a source on or off in one click.</li>
       <li><b>History</b>: in Settings, clear recents or watched marks and resume positions, without touching favourites or sources.</li>
     </ul>
 

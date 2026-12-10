@@ -64,3 +64,7 @@ Loupe dans le menu (raccourci `/` ou Ctrl/Cmd+K). `tools/build_pages.py` génèr
 ## Annoncer une nouveauté (autocollant d'accueil)
 
 L'autocollant orange-rose et la pastille « Nouveau » en haut de la page d'accueil sont réglés dans `tools/highlight.py` (dictionnaire `HIGHLIGHT` : mot du haut, titre court, texte du bas, phrase de la pastille, lien, icône `phone`, `tv`, `apple` ou `star`, en français et en anglais). Pour une nouvelle annonce, modifier ce dictionnaire puis lancer `python3 tools/build_pages.py`. `HIGHLIGHT = None` retire tout. Sur mobile, seul l'autocollant (version compacte) est affiché.
+
+## Liens de téléchargement
+
+Tous les boutons `data-dl` sont réécrits à la génération (`DL_URLS` dans `tools/build_pages.py`) vers les adresses du Worker (`/dl/android-arm64`, `/dl/mac`, `/dl/windows`…). Le Worker (`src/worker.js`) cherche le fichier dans les releases GitHub (3 pages de 100, première release de la bonne famille qui contient le fichier), puis, si l'API est limitée, dans le flux Atom en vérifiant que le fichier existe, sinon renvoie vers la page du site. `public/site.js` ne modifie plus les liens : il n'affiche que la taille et la version. Un nouveau nom de fichier de release doit être ajouté dans `ROUTES` (worker), `ASSETS` (site.js) et `DL_URLS` (build).

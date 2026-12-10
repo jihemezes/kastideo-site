@@ -32,7 +32,7 @@ import illustrations  # noqa: E402
 
 PUB = os.path.join(ROOT, "public")
 SITE = "https://kastideo.com"
-LASTMOD = "2026-12-06"
+LASTMOD = "2026-12-10"
 LANGS = ("fr", "en")
 
 LEGAL = [
@@ -243,6 +243,7 @@ MENU_NAMES = {
     "guide-films-series": ("Fiches films et séries (TMDB)", "Film and series details (TMDB)"),
     "guide-epg-replay": ("Guide TV et replay", "TV guide and replay"),
     "guide-enregistrer": ("Enregistrer une émission", "Record a programme"),
+    "guide-chaines-du-monde": ("Chaînes du monde", "World channels"),
     "guide-ipv4": ("Erreur 520 : forcer l'IPv4", "Error 520: force IPv4"),
     "guide-listes-m3u-publiques": ("Listes M3U publiques", "Public M3U lists"),
 }
@@ -552,8 +553,29 @@ def _asset_hash(name):
     return hashlib.md5(open(os.path.join(ROOT, "public", name), "rb").read()).hexdigest()[:8]
 
 
+# Boutons de téléchargement : tous passent par le Worker (src/worker.js), qui redirige vers le fichier de la
+# dernière version existante. Le lien fonctionne donc sans JavaScript et même si l'API GitHub est limitée.
+DL_URLS = {
+    "mac": "/dl/mac", "win-setup": "/dl/windows", "win-zip": "/dl/windows-zip",
+    "deb22": "/dl/deb22", "deb24": "/dl/deb", "appimage-x86": "/dl/linux", "appimage-arm": "/dl/linux-arm",
+    "apk-arm64": "/dl/android-arm64", "apk-v7a": "/dl/android-v7a", "apk-universal": "/dl/android-universal",
+}
+
+
+def _dl_links(text):
+    def fix(m):
+        tag = m.group(0)
+        key = re.search(r'data-dl="([^"]+)"', tag).group(1)
+        if key not in DL_URLS:
+            raise SystemExit("data-dl inconnu : " + key)
+        tag = re.sub(r' href="[^"]*"', ' href="%s"' % DL_URLS[key], tag, count=1)
+        return re.sub(r' target="_blank"| rel="noopener"', "", tag)
+    return re.sub(r'<a [^>]*data-dl="[^"]+"[^>]*>', fix, text)
+
+
 def write(path, text):
     # Anti-cache : le navigateur recharge site.css / site.js dès qu'ils changent.
+    text = _dl_links(text)
     for name in ("site.css", "site.js"):
         text = re.sub(r'(["/])%s"' % re.escape(name), r'\1%s?v=%s"' % (name, _asset_hash(name)), text)
     os.makedirs(os.path.dirname(path), exist_ok=True)

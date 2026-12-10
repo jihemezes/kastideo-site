@@ -73,6 +73,8 @@
     var n = (v >= 100 ? Math.round(v) : Math.round(v * 10) / 10).toString();
     return lang === 'en' ? n + ' MB' : n.replace('.', ',') + ' Mo';
   }
+  // Pour chaque famille : les 6 releases publiées les plus récentes (la première n'a pas toujours son fichier :
+  // elle peut être en cours de publication). Les liens de téléchargement, eux, passent par le Worker (/dl/…).
   function pick(releases) {
     var out = {};
     releases.forEach(function (r) {
@@ -80,32 +82,33 @@
       var f = family(r.tag_name);
       if (!f) return;
       var t = Date.parse(r.published_at || r.created_at) || 0;
-      if (!out[f] || t > out[f].t) out[f] = { t: t, tag: r.tag_name, assets: r.assets || [] };
+      (out[f] = out[f] || []).push({
+        t: t, tag: r.tag_name,
+        assets: (r.assets || []).map(function (x) { return { name: x.name, size: x.size }; })
+      });
+    });
+    Object.keys(out).forEach(function (f) {
+      out[f].sort(function (a, b) { return b.t - a.t; });
+      out[f] = out[f].slice(0, 6);
     });
     return out;
   }
   function renderReleases() {
     if (!latest) return;
     document.querySelectorAll('[data-ver]').forEach(function (el) {
-      var r = latest[el.getAttribute('data-ver')];
-      if (r) el.textContent = ver(r.tag);
+      var l = latest[el.getAttribute('data-ver')];
+      if (l && l[0]) el.textContent = ver(l[0].tag);
     });
     document.querySelectorAll('[data-dl]').forEach(function (a) {
       var spec = ASSETS[a.getAttribute('data-dl')];
-      if (!spec) return;
-      var r = latest[spec[0]];
       var size = a.querySelector('[data-size]');
-      if (!r) { if (size) size.textContent = ''; return; }
-      var asset = null;
-      r.assets.forEach(function (x) { if (!asset && spec[1].test(x.name)) asset = x; });
-      if (asset) {
-        a.href = asset.browser_download_url;
-        a.removeAttribute('target');
-        if (size) size.textContent = mb(asset.size) + ' · ' + ver(r.tag);
-      } else {
-        a.href = 'https://github.com/' + REPO + '/releases/tag/' + r.tag;
-        if (size) size.textContent = '';
-      }
+      if (!spec) return;
+      var list = latest[spec[0]] || [], asset = null, rel = null;
+      list.forEach(function (r) {
+        if (asset) return;
+        r.assets.forEach(function (x) { if (!asset && spec[1].test(x.name)) { asset = x; rel = r; } });
+      });
+      if (size) size.textContent = asset ? mb(asset.size) + ' · ' + ver(rel.tag) : '';
     });
   }
   function needsReleases() {
@@ -113,13 +116,13 @@
   }
   function loadReleases() {
     if (!needsReleases() || !window.fetch) return;
-    var KEY = 'kastideo.releases', cached = null;
+    var KEY = 'kastideo.releases2', cached = null;
     try {
       var raw = sessionStorage.getItem(KEY);
       if (raw) { var o = JSON.parse(raw); if (Date.now() - o.at < 600000) cached = o.data; }
     } catch (e) {}
     if (cached) { latest = cached; renderReleases(); return; }
-    fetch('https://api.github.com/repos/' + REPO + '/releases?per_page=50', { headers: { Accept: 'application/vnd.github+json' } })
+    fetch('https://api.github.com/repos/' + REPO + '/releases?per_page=100', { headers: { Accept: 'application/vnd.github+json' } })
       .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
       .then(function (list) {
         latest = pick(list);
@@ -205,7 +208,7 @@
     var KEY = 'kastideo.news', cached = null;
     try { var raw = sessionStorage.getItem(KEY); if (raw) { var o = JSON.parse(raw); if (Date.now() - o.at < 600000) cached = o.data; } } catch (e) {}
     if (cached) { renderNews(root, cached); return; }
-    fetch('https://api.github.com/repos/' + REPO + '/releases?per_page=50', { headers: { Accept: 'application/vnd.github+json' } })
+    fetch('https://api.github.com/repos/' + REPO + '/releases?per_page=100', { headers: { Accept: 'application/vnd.github+json' } })
       .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
       .then(function (list) {
         var slim = list.map(function (r) { return { tag_name: r.tag_name, draft: r.draft, prerelease: r.prerelease, published_at: r.published_at, created_at: r.created_at, body: r.body }; });
